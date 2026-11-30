@@ -1,0 +1,28 @@
+{
+  "slug": "gtsdragon",
+  "name": "gtsdragon",
+  "bio": "Building Doodle to Art, a sketch-to-illustration canvas, and TarotPause, an interactive tarot experience for personal reflection.",
+  "location": "Remote",
+  "github": "gtsdragon",
+  "tags": [
+    "Web apps",
+    "Illustration"
+  ],
+  "tools": [
+    "React",
+    "Go",
+    "PostgreSQL"
+  ],
+  "projects": [
+    {
+      "name": "Doodle to Art",
+      "description": "One free original per signed-in account. Draw, generate and download without an added watermark. Failures preserve the free try. Further images use credits.",
+      "url": "https://doodletoart.site/en"
+    },
+    {
+      "name": "TarotPause",
+      "description": "One free guest reading, then up to three free per day after sign-in. Pick three or six cards to explore a question for entertainment and reflection.",
+      "url": "https://tarotpause.shop/en"
+    }
+  ]
+}
