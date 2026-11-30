@@ -1,0 +1,30 @@
+{
+  "slug": "loukman-nacik",
+  "name": "Loukman Nacik",
+  "bio": "Designer of 15 years and solo founder of Kite (kite.new), an agent-first design tool where humans and AI agents work on one canvas.",
+  "location": "Remote",
+  "website": "https://kite.new",
+  "github": "itsloukman",
+  "socials": {
+    "x": "https://x.com/itsloukman"
+  },
+  "tags": [
+    "Design",
+    "AI",
+    "MCP",
+    "Developer Tools",
+    "SaaS"
+  ],
+  "tools": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "projects": [
+    {
+      "name": "Kite",
+      "description": "Agent-first design tool: Claude, ChatGPT, Cursor or Codex draw real, editable layers over a hosted MCP server, in the file your team edits.",
+      "url": "https://kite.new"
+    }
+  ]
+}
