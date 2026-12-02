@@ -1,0 +1,40 @@
+{
+  "slug": "ant-games",
+  "name": "Ant Games",
+  "bio": "Independent creator of Ant Games, a site of free original browser games with no sign-up, no pay-to-win, and nothing to install — built with heavy AI assistance (Claude models).",
+  "location": "Remote",
+  "website": "https://antgames.ai/",
+  "github": "newblockorg",
+  "tags": [
+    "Browser Games",
+    "Indie Games",
+    "Web",
+    "Simulation",
+    "Roguelite"
+  ],
+  "tools": [
+    "Claude"
+  ],
+  "projects": [
+    {
+      "name": "WARSHIP WORKSHOP",
+      "description": "Free 3D warship builder and space auto battler with 289 parts, 30 hulls, and a 1000-place ladder.",
+      "url": "https://antgames.ai/play/warship-workshop/"
+    },
+    {
+      "name": "BRIDGE STRESS TEST",
+      "description": "Free physics bridge-building simulation with timber, rope, iron and steel, stress colours, slow-motion break replays, 60 levels, and a sandbox editor.",
+      "url": "https://antgames.ai/play/bridge-stress-test/"
+    },
+    {
+      "name": "SCARECROW SMASHER",
+      "description": "Free arena brawler where you only move; your chained iron ball swings itself across 8 waves plus the Scarecrow King, with 26 cards and 10 nights.",
+      "url": "https://antgames.ai/play/scarecrow-smasher/"
+    },
+    {
+      "name": "STAR AGAINST THE DARK",
+      "description": "Free space survivor-like roguelite where orbiting worlds are your weapons, featuring alignment beams, 5 epochs & 5 bosses, daily run, and endless mode.",
+      "url": "https://antgames.ai/play/star-against-the-dark/"
+    }
+  ]
+}
