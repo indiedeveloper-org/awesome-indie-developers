@@ -8,6 +8,7 @@ const PROFILE_FIELDS = new Set([
   'location',
   'github',
   'website',
+  'avatar',
   'tags',
   'tools',
   'projects',
@@ -106,6 +107,19 @@ export function validate(profile, filename) {
     fail('"website" must be an HTTPS URL without credentials.');
   }
 
+  if (profile.avatar !== undefined) {
+    validateImageUrl(profile.avatar, 'avatar');
+  }
+
+  function validateImageUrl(value, label) {
+    if (!isHttpsUrl(value) || value.length > 2048) {
+      fail(
+        `"${label}" must be an HTTPS URL without credentials, ` +
+        'up to 2,048 characters. Omit it to use the default.'
+      );
+    }
+  }
+
   for (const field of ['tags', 'tools']) {
     const values = profile[field];
 
@@ -125,14 +139,11 @@ export function validate(profile, filename) {
   // Tool approval is handled by the website.
   // Unapproved tool names are accepted here.
 
-  if (
-    !Array.isArray(profile.projects) ||
-    profile.projects.length > 6
-  ) {
-    fail('"projects" must be an array of up to 6 projects.');
+  if (!Array.isArray(profile.projects)) {
+    fail('"projects" must be an array.');
   }
 
-  const projectFields = new Set(['name', 'description', 'url']);
+  const projectFields = new Set(['name', 'description', 'url', 'image', 'logo']);
 
   for (const [index, project] of profile.projects.entries()) {
     const label = `projects[${index}]`;
@@ -157,6 +168,12 @@ export function validate(profile, filename) {
 
     if (!isHttpsUrl(project.url)) {
       fail(`"${label}.url" must be an HTTPS URL without credentials.`);
+    }
+
+    for (const field of ['image', 'logo']) {
+      if (project[field] !== undefined) {
+        validateImageUrl(project[field], `${label}.${field}`);
+      }
     }
   }
 
