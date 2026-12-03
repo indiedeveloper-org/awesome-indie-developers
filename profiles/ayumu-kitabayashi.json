@@ -1,0 +1,18 @@
+{
+  "slug": "ayumu-kitabayashi",
+  "name": "Ayumu Kitabayashi",
+  "bio": "Independent developer in Hokkaido, Japan. I build minulo, an app for iPhone, Android and Mac that hides Instagram Reels and YouTube Shorts.",
+  "location": "Hokkaido, Japan",
+  "website": "https://minulo.app/en/",
+  "github": "ayumu-kitabayashi",
+  "tags": ["iOS", "Android", "macOS", "Digital wellbeing"],
+  "tools": ["Expo", "React Native", "TypeScript", "Swift"],
+  "projects": [
+    {
+      "name": "minulo",
+      "description": "Hides Instagram Reels, YouTube Shorts and suggested posts on 10 social networks, on iPhone, Android and Mac. Messages and regular videos still work.",
+      "url": "https://minulo.app/en/",
+      "logo": "https://minulo.app/icon-180.png"
+    }
+  ]
+}
