@@ -1,0 +1,27 @@
+{
+  "slug": "rockyyang",
+  "name": "Rocky Yang",
+  "bio": "Building fast, zero-upload, browser-local creative audio and media web tools powered by the Web Audio API, Canvas, and WebCodecs.",
+  "location": "Remote",
+  "website": "https://audiovisualizeronline.com",
+  "github": "soler-yang",
+  "tags": [
+    "Web",
+    "Audio",
+    "Visualization",
+    "Browser Tools"
+  ],
+  "tools": [
+    "JavaScript",
+    "Web Audio API",
+    "WebCodecs",
+    "Cloudflare"
+  ],
+  "projects": [
+    {
+      "name": "Audio Visualizer Online",
+      "description": "Browser-local Web Audio and WebCodecs audio visualizer with 15 modes (spectrum, radial, Spotify Canvas, lyric video) and local MP4/WebM/PNG/SVG export.",
+      "url": "https://audiovisualizeronline.com"
+    }
+  ]
+}
