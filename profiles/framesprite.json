@@ -1,0 +1,29 @@
+{
+  "slug": "framesprite",
+  "name": "FrameSprite",
+  "bio": "Building FrameSprite, a browser-based 2D game sprite sheet & animation studio helping indie developers generate consistent character sprites, transparent PNG/GIF exports, and tilemaps.",
+  "location": "Remote",
+  "website": "https://www.framesprite.com/",
+  "github": "2017303100",
+  "tags": [
+    "Game Dev",
+    "2D Art",
+    "Pixel Art",
+    "Animation",
+    "SaaS"
+  ],
+  "tools": [
+    "TypeScript",
+    "Next.js",
+    "Canvas",
+    "Godot",
+    "Unity"
+  ],
+  "projects": [
+    {
+      "name": "FrameSprite",
+      "description": "AI-powered 2D game sprite sheet & animation studio with pose consistency, transparent PNG/GIF export, and client-side tilemap tools.",
+      "url": "https://www.framesprite.com/"
+    }
+  ]
+}
