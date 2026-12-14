@@ -1,0 +1,41 @@
+{
+  "slug": "prank7",
+  "name": "Prashant Abhishek",
+  "bio": "Building ThousandGiftIdeas, a gift guide site with 2,000+ hand-picked guides and free gifting tools that work without an account.",
+  "location": "Remote",
+  "website": "https://thousandgiftideas.com",
+  "github": "prank7",
+  "tags": [
+    "Content sites",
+    "SEO",
+    "Free tools"
+  ],
+  "tools": [
+    "Astro",
+    "SQLite",
+    "Tailwind CSS",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "name": "ThousandGiftIdeas",
+      "description": "Hand-picked gift guides for every person, interest and occasion, refreshed daily.",
+      "url": "https://thousandgiftideas.com"
+    },
+    {
+      "name": "Secret Santa Generator",
+      "description": "Draw names with exclusions and a budget. Everyone gets a private reveal link. No sign-up, no emails, nothing stored on a server.",
+      "url": "https://thousandgiftideas.com/tools/secret-santa-generator"
+    },
+    {
+      "name": "Gift Budget Calculator",
+      "description": "Median gift prices by relationship and occasion from 52,000+ curated gifts, with a planner that splits a total budget across your list.",
+      "url": "https://thousandgiftideas.com/tools/gift-budget-calculator"
+    },
+    {
+      "name": "Gift Finder",
+      "description": "Filter thousands of hand-picked gifts by person, interest, occasion and budget.",
+      "url": "https://thousandgiftideas.com/tools/gift-finder"
+    }
+  ]
+}
