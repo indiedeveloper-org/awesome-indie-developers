@@ -1,0 +1,21 @@
+{
+  "slug": "themaildog",
+  "name": "MD Jannatul Nayeem",
+  "bio": "Maker of FairValid, a service for verifying email lists and finding verified work emails with FairMatch.",
+  "location": "Remote",
+  "github": "moonlitnayeem",
+  "website": "https://fairvalid.com/",
+  "tags": [
+    "SaaS",
+    "email",
+    "MCP"
+  ],
+  "tools": [],
+  "projects": [
+    {
+      "name": "FairValid",
+      "description": "Verify supplied email addresses through a web app or API, or find verified work emails with FairMatch; an account and credit limits apply.",
+      "url": "https://fairvalid.com/"
+    }
+  ]
+}
