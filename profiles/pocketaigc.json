@@ -1,0 +1,39 @@
+{
+  "slug": "pocketaigc",
+  "name": "SeedTopic Engineering",
+  "bio": "Building SeedTopic, a self-serve Reddit marketing platform and OpenAPI 3.1 REST API with subreddit rule pre-checks, logged-out visibility verification, and open-source AutoMod diagnostic tools.",
+  "location": "Remote",
+  "website": "https://seedtopic.com/en/home",
+  "github": "Pocketaigc",
+  "tags": [
+    "SaaS",
+    "API",
+    "Open source",
+    "Developer tools",
+    "Marketing"
+  ],
+  "tools": [
+    "Python",
+    "Nodejs",
+    "TypeScript",
+    "OpenAPI",
+    "GitHub Actions"
+  ],
+  "projects": [
+    {
+      "name": "SeedTopic",
+      "description": "Self-serve Reddit marketing platform with free first brand diagnosis, rule pre-checks, 48h-30d retention auto-refunds, and REST API.",
+      "url": "https://seedtopic.com/en/home"
+    },
+    {
+      "name": "SeedTopic Reddit Marketing API",
+      "description": "OpenAPI 3.1 Customer REST API (/api/client/v1) for subreddit rule pre-checks, scheduled posting, OP replies, and HMAC webhooks.",
+      "url": "https://seedtopic.com/en/features/reddit-marketing-api"
+    },
+    {
+      "name": "Reddit AutoMod Pre-Check Examples",
+      "description": "MIT-licensed Python, Node.js, cURL, and Bruno examples plus a standalone logged-out Reddit post visibility checker.",
+      "url": "https://github.com/Pocketaigc/reddit-automod-precheck-examples"
+    }
+  ]
+}
