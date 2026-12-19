@@ -1,0 +1,36 @@
+{
+  "slug": "sternzeichenrechner",
+  "name": "Sternzeichenrechner.de",
+  "bio": "German astrology site with free birth chart calculators, a moon calendar and open data on births and eclipses. The charts are calculated in the browser.",
+  "location": "Remote",
+  "github": "sternzeichenrechner",
+  "website": "https://sternzeichenrechner.de/",
+  "tags": [
+    "astrology",
+    "calculators",
+    "moon calendar",
+    "open data",
+    "german"
+  ],
+  "tools": [
+    "Astro",
+    "TypeScript"
+  ],
+  "projects": [
+    {
+      "name": "Sternzeichenrechner.de",
+      "description": "Free German birth chart with a clickable wheel, rising sign and moon sign, no sign-up.",
+      "url": "https://sternzeichenrechner.de/geburtshoroskop-berechnen"
+    },
+    {
+      "name": "Mondkalender 2027",
+      "description": "German moon calendar for 2027 with all phases and eclipses, one printable A4 page per month.",
+      "url": "https://sternzeichenrechner.de/mondkalender-2027"
+    },
+    {
+      "name": "Daten",
+      "description": "CSV files on births per day in Germany, moon phases and the solar eclipse of 2 August 2027.",
+      "url": "https://sternzeichenrechner.de/daten"
+    }
+  ]
+}
