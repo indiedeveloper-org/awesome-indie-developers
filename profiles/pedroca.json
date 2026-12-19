@@ -1,0 +1,28 @@
+{
+  "slug": "pedroca",
+  "name": "Pedroca",
+  "avatar": "https://raw.githubusercontent.com/bitchballout/yoio-bot/main/icon.png",
+  "bio": "Brazilian indie developer building yoio, a chatbot with no AI and no language model. Rules, Markov chains and grammar instead of an LLM.",
+  "location": "Brazil",
+  "website": "https://yoio.is-a.bot",
+  "github": "bitchballout",
+  "tags": [
+    "Open source",
+    "Chatbots",
+    "Android",
+    "NLP"
+  ],
+  "tools": [
+    "Java",
+    "Android",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "yoio",
+      "description": "A Brazilian rule based chatbot with no AI. It learns from conversation, builds its own sentences and remembers you.",
+      "url": "https://yoio.is-a.bot",
+      "logo": "https://raw.githubusercontent.com/bitchballout/yoio-bot/main/icon.png"
+    }
+  ]
+}
