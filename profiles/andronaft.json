@@ -1,0 +1,117 @@
+{
+  "slug": "andronaft",
+  "name": "Andrii Zhukovskyi",
+  "bio": "Solo developer behind Dre Dev: small paid Flutter apps for tradespeople and everyday life. Offline, no account, no ads.",
+  "location": "Remote",
+  "website": "https://zhukovskyi.space",
+  "github": "andronaft",
+  "tags": [
+    "Mobile apps",
+    "Solo founder",
+    "Indie",
+    "Bootstrapped"
+  ],
+  "tools": [
+    "Flutter",
+    "Dart",
+    "RevenueCat",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "Electrician Calc",
+      "description": "Wire and breaker size, voltage drop and conduit fill from NEC 2023 and IEC tables. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/electrician-calc/"
+    },
+    {
+      "name": "HVAC Charge",
+      "description": "Superheat, subcooling and PT charts for 22 refrigerants, for HVAC techs. Android.",
+      "url": "https://zhukovskyi.space/apps/hvac-charge/"
+    },
+    {
+      "name": "PoolPro",
+      "description": "Turns a pool test reading into exact chemical doses, with CSI and LSI water balance. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/poolpro/"
+    },
+    {
+      "name": "SiteLog",
+      "description": "Construction daily reports and punch lists with photos, sent as a PDF. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/sitelog/"
+    },
+    {
+      "name": "PaintBid",
+      "description": "Painting estimates and client quotes for painters. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/paintbid/"
+    },
+    {
+      "name": "RoofCalc",
+      "description": "Roofing material and cost estimates. Android.",
+      "url": "https://zhukovskyi.space/apps/roofcalc/"
+    },
+    {
+      "name": "SoftWash",
+      "description": "Soft-wash and pressure-washing quotes. Android.",
+      "url": "https://zhukovskyi.space/apps/softwash/"
+    },
+    {
+      "name": "CoatCalc",
+      "description": "Epoxy floor kit calculator and PDF quotes for coating contractors. Android.",
+      "url": "https://zhukovskyi.space/apps/coatcalc/"
+    },
+    {
+      "name": "Lye Calc",
+      "description": "Cold process soap calculator for lye, water and superfat. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/lye-calc/"
+    },
+    {
+      "name": "Focus Sprint",
+      "description": "ADHD-friendly focus timer that starts with 5-minute sprints and a buddy. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/focus-sprint/"
+    },
+    {
+      "name": "FastWise",
+      "description": "Intermittent fasting timer. Android.",
+      "url": "https://zhukovskyi.space/apps/fastwise/"
+    },
+    {
+      "name": "Water Buddy",
+      "description": "Hydration tracker with a friendly water drop. iPhone.",
+      "url": "https://zhukovskyi.space/apps/water-buddy/"
+    },
+    {
+      "name": "Cooked Twice",
+      "description": "Offline recipe diary that remembers how you changed each dish. iPhone.",
+      "url": "https://zhukovskyi.space/apps/cooked-twice/"
+    },
+    {
+      "name": "Mozhna",
+      "description": "One number: how much you can safely spend until payday. iPhone.",
+      "url": "https://zhukovskyi.space/apps/mozhna/"
+    },
+    {
+      "name": "Days Until",
+      "description": "Countdown widgets for trips, birthdays and deadlines, with no ads. Android.",
+      "url": "https://zhukovskyi.space/apps/days-until/"
+    },
+    {
+      "name": "LiD Test",
+      "description": "Practice for the German Leben in Deutschland test, in German and English. iOS and Android.",
+      "url": "https://zhukovskyi.space/apps/lid-test/"
+    },
+    {
+      "name": "Japan Trip Planner",
+      "description": "Itinerary, packing and tickets for a trip to Japan. iPhone.",
+      "url": "https://zhukovskyi.space/apps/japan-trip/"
+    },
+    {
+      "name": "Marble Brook",
+      "description": "Calm chain-shooter marble game with no ads. iPhone.",
+      "url": "https://zhukovskyi.space/apps/marble-brook/"
+    },
+    {
+      "name": "Tidy Tubes",
+      "description": "Water sort puzzle with no ads. iPhone.",
+      "url": "https://zhukovskyi.space/apps/tidy-tubes/"
+    }
+  ]
+}
