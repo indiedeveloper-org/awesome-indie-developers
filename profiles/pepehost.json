@@ -1,0 +1,26 @@
+{
+  "slug": "pepehost",
+  "name": "PepeHost",
+  "bio": "Independent maker of PepeHost, Minecraft server hosting in Europe: a Pterodactyl-based panel, Basic plans in Falkenstein (Germany), Ryzen 9 9950X Premium plans in Warsaw and a 7-day free test server.",
+  "location": "Europe",
+  "website": "https://pepehost.eu/en/",
+  "avatar": "https://pepehost.eu/images/pepeLogo.png",
+  "github": "pepehostpl",
+  "tags": [
+    "Minecraft",
+    "Game Servers",
+    "Hosting",
+    "Bootstrapped"
+  ],
+  "tools": [
+    "Pterodactyl"
+  ],
+  "projects": [
+    {
+      "name": "PepeHost",
+      "description": "Minecraft server hosting in Europe with a Pterodactyl-based panel, plans from €0.99/week and a 7-day free test server.",
+      "url": "https://pepehost.eu/en/",
+      "logo": "https://pepehost.eu/images/pepeLogo.png"
+    }
+  ]
+}
