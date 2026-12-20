@@ -44,6 +44,11 @@
       "url": "https://zhukovskyi.space/apps/paintbid/"
     },
     {
+      "name": "FileForge",
+      "description": "85 free file tools that run in the browser: HEIC to JPG, compress and resize images, merge, split and sign PDFs, Markdown to PDF, CSV to JSON.",
+      "url": "https://zhukovskyi.space/tools/fileforge/"
+    },
+    {
       "name": "RoofCalc",
       "description": "Roofing material and cost estimates. Android.",
       "url": "https://zhukovskyi.space/apps/roofcalc/"
