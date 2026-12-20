@@ -1,0 +1,62 @@
+{
+  "slug": "honghui",
+  "name": "Honghui",
+  "bio": "Indie web developer building focused, no-signup browser utilities for iOS developers, designers, runners, makers, and print workflows.",
+  "location": "Remote",
+  "github": "honghui",
+  "tags": [
+    "Indie",
+    "Web tools",
+    "Solo founder",
+    "Utilities"
+  ],
+  "tools": [
+    "Astro",
+    "TypeScript",
+    "JavaScript",
+    "SVG",
+    "PDF"
+  ],
+  "projects": [
+    {
+      "name": "IAP Screenshot Check",
+      "description": "Client-side App Store Connect in-app purchase review screenshot checker for pixel dimensions, PNG/JPEG format, and transparency.",
+      "url": "https://iapscreenshot.com/"
+    },
+    {
+      "name": "Visual Timer for Google Slides",
+      "description": "Free Chrome extension and web timer for adding a live countdown progress bar inside Google Slides presentations.",
+      "url": "https://visualtimer.org/google-slides-timer/"
+    },
+    {
+      "name": "Free Bubble Letters",
+      "description": "Browser-based printable bubble letter generator with 3 bubble fonts, outline or color styles, and PDF, PNG, or SVG export.",
+      "url": "https://freebubbleletters.org/"
+    },
+    {
+      "name": "Free Printer Test Page",
+      "description": "No-signup browser printer test sheet with CMYK color blocks, gradients, fine lines, and a ruler in US Letter or A4 PDF.",
+      "url": "https://freeprintertestpage.com/"
+    },
+    {
+      "name": "DIY Calculator",
+      "description": "Free construction and landscaping calculators for gravel, concrete, mulch, pavers, tile, and fencing estimates.",
+      "url": "https://diycalculator.org/"
+    },
+    {
+      "name": "Pace Chart",
+      "description": "Running pace chart and printable split pace band generator for marathon, half marathon, 10K, and 5K races.",
+      "url": "https://pacechart.org/"
+    },
+    {
+      "name": "Bingo Print Kit",
+      "description": "Free printable bingo card generator supporting up to 100 unique cards with custom words or images in US Letter or A4 PDF.",
+      "url": "https://www.bingoprintkit.com/"
+    },
+    {
+      "name": "Free Graph Paper",
+      "description": "Customizable printable graph, dot grid, isometric, and engineering paper generator exporting true-scale PDFs.",
+      "url": "https://freegraphpaper.org/"
+    }
+  ]
+}
