@@ -1,0 +1,37 @@
+{
+  "slug": "ledgerkitdesign",
+  "name": "Minho Park",
+  "bio": "Solo maker behind LedgerKitDesign: free browser calculators for US service trades and Korean freelancers, plus practical spreadsheet templates. No sign-up, everything runs in the browser.",
+  "location": "Incheon, South Korea",
+  "website": "https://dotorymook-studio.github.io/",
+  "github": "dotorymook-studio",
+  "tags": [
+    "Indie",
+    "Web tools",
+    "Calculators",
+    "Small business",
+    "Freelancers",
+    "Solo founder"
+  ],
+  "tools": [
+    "HTML",
+    "JavaScript",
+    "GitHub Pages",
+    "Excel"
+  ],
+  "projects": [
+    {
+      "name": "Small Biz Pricing Tools",
+      "description": "38 free pricing, profit and invoice calculators for US service trades — floor price, suggested quote, profit per hour and break-even.",
+      "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/"
+    },
+    {
+      "name": "프리랜서 계산소",
+      "description": "31 free Korean tax and freelance calculators — 3.3% withholding, VAT, severance pay and more — with 31 plain-language guides.",
+      "url": "https://dotorymook-studio.github.io/freelancer-tax-tools/"
+    }
+  ],
+  "socials": {
+    "linkedin": "https://www.linkedin.com/in/minhoparkledgerkit/"
+  }
+}
