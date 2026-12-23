@@ -1,0 +1,39 @@
+{
+  "slug": "ivan-richter",
+  "name": "Ivan Richter",
+  "avatar": "https://avatars.githubusercontent.com/u/13511443?v=4",
+  "bio": "I run Anriku, a Google Cloud consultancy. I could have used a photo of some clouds on our homepage, but it does say Keep Moving.",
+  "location": "Europe",
+  "website": "https://anriku.com",
+  "github": "IvanRichter",
+  "tags": [
+    "Open source",
+    "Cloud infrastructure",
+    "Data engineering",
+    "Creative coding"
+  ],
+  "tools": [
+    "Google Cloud",
+    "Pulumi",
+    "TypeScript",
+    "Rust",
+    "Bun",
+    "WebGPU",
+    "WGSL"
+  ],
+  "projects": [
+    {
+      "name": "WebGPU storm clouds",
+      "description": "Compare frame times with and without lightning, then read the WGSL that drew it. The animation needs WebGPU and contains flashes.",
+      "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+      "image": "https://repository-images.githubusercontent.com/1497695803/bc7950bf-8968-4d91-8f30-21cdfe33c11d",
+      "logo": "https://anriku.com/favicon.svg"
+    }
+  ],
+  "socials": {
+    "x": "https://x.com/ivan_richter",
+    "linkedin": "https://www.linkedin.com/in/ivanrichter/",
+    "youtube": "https://www.youtube.com/@ivan.anriku",
+    "facebook": "https://www.facebook.com/ivan.anriku/"
+  }
+}
