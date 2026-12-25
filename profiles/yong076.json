@@ -1,0 +1,64 @@
+{
+  "slug": "yong076",
+  "name": "Daniel Kim",
+  "bio": "Solo developer in Songdo, South Korea. I build and run iOS, Android, macOS, and web utilities and offline games under Trappist.",
+  "location": "Songdo, South Korea",
+  "website": "https://trappist.app/",
+  "github": "yong076",
+  "tags": [
+    "Mobile apps",
+    "iOS",
+    "Android",
+    "macOS",
+    "Indie",
+    "Solo founder"
+  ],
+  "tools": [
+    "Swift",
+    "TypeScript",
+    "Flutter",
+    "Three.js",
+    "Python"
+  ],
+  "projects": [
+    {
+      "name": "Sidefill",
+      "description": "Safari extension for the iPhone Duo outer display (iOS 26+): full-width pages under side controls with tappable links. $1.99 one-time purchase.",
+      "url": "https://apps.apple.com/app/id6830004679"
+    },
+    {
+      "name": "Sidefill Clear",
+      "description": "On-device Safari ad and tracker blocker for iPhone (iOS 26+) using EasyList and EasyPrivacy. Free download, 7-day trial, then monthly/yearly subscription.",
+      "url": "https://apps.apple.com/app/id6848483855"
+    },
+    {
+      "name": "Cambler",
+      "description": "Camera app for iPhone and Android with 39 CCD digicam, 35mm film, early phone, and camcorder bodies. Free download, 7-day trial, then monthly Pro subscription.",
+      "url": "https://cambler.app/"
+    },
+    {
+      "name": "Bubble Ocean Friends",
+      "description": "Offline, ad-free ocean exploration game for ages 6-8 across 13 zones and 64 stages. One-time purchase on iOS ($0.99) and Android ($3.69).",
+      "url": "https://apps.apple.com/app/id6835361966"
+    },
+    {
+      "name": "GolfHotel",
+      "description": "Free offline 3D canyon-flight arcade game for iPhone and iPad with 30-second 20-crystal runs and a 3-stop canyon tour. No ads or in-app purchases.",
+      "url": "https://apps.apple.com/app/id6846660822"
+    },
+    {
+      "name": "Agent Cat",
+      "description": "Free macOS, iOS, and Android usage monitor showing token activity and quota limits for Claude Code, Codex, Gemini CLI, and other AI coding agents.",
+      "url": "https://agentcat.app/"
+    },
+    {
+      "name": "AIDAN",
+      "description": "AI practice and quiz platform covering 15 courses from prompt and context design to agent operations, available on web and Android.",
+      "url": "https://aidan.agentcat.app/"
+    }
+  ],
+  "socials": {
+    "x": "https://x.com/yong076",
+    "threads": "https://www.threads.com/@yong076"
+  }
+}
