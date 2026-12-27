@@ -1,0 +1,23 @@
+{
+  "slug": "jimmysenior",
+  "name": "jimmysenior",
+  "bio": "Independent solo maker of LobbyClip, an AI photo-to-video web app for short duo clips of friends, couples and pets.",
+  "location": "Project based in China",
+  "github": "jimmysenior",
+  "website": "https://www.lobbyclip.com/",
+  "tags": [
+    "AI",
+    "Web",
+    "Solo founder"
+  ],
+  "tools": [
+    "Codex"
+  ],
+  "projects": [
+    {
+      "name": "LobbyClip",
+      "description": "Paid photo-to-video web app for 1–15 second duo clips from photos of friends, couples or pets.",
+      "url": "https://www.lobbyclip.com/"
+    }
+  ]
+}
