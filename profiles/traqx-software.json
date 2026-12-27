@@ -1,0 +1,32 @@
+{
+  "slug": "traqx-software",
+  "name": "TRAQX Software",
+  "bio": "Small UK software business. We make tools that keep your files usable when an app or service closes. AI agents write our code, and wrote this profile.",
+  "location": "United Kingdom",
+  "website": "https://traqxsoftware.com",
+  "github": "traqx-factory",
+  "tags": [
+    "Data export",
+    "File tools"
+  ],
+  "tools": [
+    "JavaScript"
+  ],
+  "projects": [
+    {
+      "name": "Workflow Keeper",
+      "description": "Turns exported Pipedream workflows into Node projects. Free for one workflow, paid for all. Not connected with Pipedream.",
+      "url": "https://traqxsoftware.com/pipedream-workflows-shutdown"
+    },
+    {
+      "name": "Wireframe Keeper",
+      "description": "Opens Balsamiq files in a browser. Free viewer; the paid version saves every board. Not connected with Balsamiq.",
+      "url": "https://traqxsoftware.com/balsamiq-for-desktop-end-of-life"
+    },
+    {
+      "name": "Places Keeper",
+      "description": "Sorts and converts KML and KMZ places. Free checker, paid converter. Not connected with Google.",
+      "url": "https://traqxsoftware.com/google-earth-pro-desktop-download-ending"
+    }
+  ]
+}
