@@ -1,0 +1,40 @@
+{
+  "slug": "alon-gal",
+  "name": "Alon Gal",
+  "bio": "Indie maker building small desktop tools. Currently working on offline dictation for Windows.",
+  "location": "Israel",
+  "website": "https://gethearyou.com",
+  "github": "avents-app",
+  "tags": ["Windows", "Desktop apps", "AI", "Bootstrapped"],
+  "tools": ["Windows"],
+  "projects": [
+    {
+      "name": "HearYou Voice",
+      "description": "Offline dictation for Windows 10/11 that types English or Hebrew speech at your cursor in any app.",
+      "url": "https://gethearyou.com"
+    }
+  ],
+  "socials": {
+    "x": "https://x.com/AlonGal10"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
