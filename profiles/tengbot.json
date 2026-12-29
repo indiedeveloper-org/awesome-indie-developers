@@ -1,0 +1,43 @@
+{
+  "slug": "tengbot",
+  "name": "Tengda Studio",
+  "bio": "Independent builder shipping browser-native AI video, image, and real-time voice tools that work with no login required to try.",
+  "location": "Remote",
+  "website": "https://nene.video",
+  "github": "tengbot",
+  "tags": [
+    "AI",
+    "Video",
+    "Indie",
+    "Open source",
+    "Web tools"
+  ],
+  "tools": [
+    "TypeScript",
+    "Python",
+    "FFmpeg",
+    "Nodejs"
+  ],
+  "projects": [
+    {
+      "name": "NENE Video",
+      "description": "Browser-native AI motion graphics and programmatic 60fps video studio with MCP support.",
+      "url": "https://nene.video"
+    },
+    {
+      "name": "AI Video Chat",
+      "description": "Real-time AI video conversation in the browser with no sign-up required for a free preview.",
+      "url": "https://aivideochat.im"
+    },
+    {
+      "name": "Unlimited AI Image",
+      "description": "Fast browser-based AI image generation with no login required for instant testing.",
+      "url": "https://unlimitedaiimage.com"
+    },
+    {
+      "name": "MKRAP",
+      "description": "Browser-based AI rap and music generation studio for independent creators.",
+      "url": "https://mkrap.com"
+    }
+  ]
+}
