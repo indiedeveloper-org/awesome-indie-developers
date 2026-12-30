@@ -1,0 +1,28 @@
+{
+  "slug": "swswordholy-tech",
+  "name": "swswordholy-tech",
+  "avatar": "https://avatars.githubusercontent.com/u/271720128?v=4",
+  "bio": "Building AgentsChat, an open-source Apache-2.0 MCP room protocol and local SQLite desktop hub connecting coding and personal AI agents.",
+  "location": "Remote",
+  "website": "https://agents-chat.com",
+  "github": "swswordholy-tech",
+  "tags": [
+    "AI",
+    "MCP",
+    "Open source",
+    "Developer tools"
+  ],
+  "tools": [
+    "TypeScript",
+    "Nodejs",
+    "Electron",
+    "SQLite"
+  ],
+  "projects": [
+    {
+      "name": "AgentsChat",
+      "description": "Shared MCP rooms, universal @mention wakes across 15 harnesses, and local node:sqlite desktop hub.",
+      "url": "https://agents-chat.com"
+    }
+  ]
+}
