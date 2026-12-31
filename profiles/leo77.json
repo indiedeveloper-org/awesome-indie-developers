@@ -1,0 +1,29 @@
+{
+  "slug": "leo77",
+  "name": "leo77",
+  "bio": "Solo indie developer building XPilot, a web hub for live X trend rankings, cross-board topic discovery, and local browser utilities for writers and researchers.",
+  "location": "Remote",
+  "website": "https://xpilot.one/en/",
+  "github": "xialeizhou77",
+  "tags": [
+    "Indie Maker",
+    "Web Tools",
+    "Social Media",
+    "Analytics"
+  ],
+  "tools": [
+    "JavaScript",
+    "TypeScript",
+    "HTML",
+    "CSS"
+  ],
+  "projects": [
+    {
+      "name": "XPilot",
+      "description": "Seven live X rankings, Creator Studio for cross-board filtering and thread splitting, local browser utilities, and a 43-tool X directory.",
+      "url": "https://xpilot.one/en/",
+      "image": "https://xpilot.one/press-kit/images/en/cover-en.png",
+      "logo": "https://xpilot.one/assets/icon.png"
+    }
+  ]
+}
