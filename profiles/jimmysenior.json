@@ -23,6 +23,11 @@
       "name": "Block Puzzle Torture",
       "description": "Free browser block-cutting puzzles with story mode, belt dash, daily challenges and a leaderboard. Story mode includes cartoon blood and screams.",
       "url": "https://www.blockpuzzletorture.fyi/"
+    },
+    {
+      "name": "Eat the Earth Guide",
+      "description": "Independent English/Chinese guide to @jakey's Patch game, with a free 15-utensil upgrade calculator and browser-local 20-flavor checklist.",
+      "url": "https://www.eattheearthguide.fyi/"
     }
   ]
 }
