@@ -1,0 +1,23 @@
+{
+  "slug": "hugo-kaimo",
+  "name": "Hugo (Kaimo Media)",
+  "bio": "Indie maker building small free web tools for niche sports and sellers. Currently shipping single-purpose calculators and training-plan generators.",
+  "location": "Remote",
+  "github": "KEithwy1030",
+  "tags": [
+    "Indie maker",
+    "Web tools",
+    "Fitness"
+  ],
+  "tools": [
+    "JavaScript",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "name": "HYROX Training Plan Generator",
+      "description": "Free 4, 8 or 12 week HYROX plan by level and training days, with stations in race order and division loads.",
+      "url": "https://hyrox-training-plan-sepia.vercel.app/"
+    }
+  ]
+}
