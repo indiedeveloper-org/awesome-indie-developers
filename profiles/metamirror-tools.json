@@ -1,0 +1,45 @@
+{
+  "slug": "metamirror-tools",
+  "name": "MetaMirror Tools",
+  "bio": "Building zero-upload, browser-native compliance & tax reconciliation Chrome extensions and FY2026 CLI audit kits for EU/UK Amazon VAT and Korean Coupang e-commerce sellers.",
+  "location": "Remote",
+  "website": "https://amazon-vat.metamirror.club/",
+  "github": "ldc861117",
+  "tags": [
+    "SaaS",
+    "Chrome Extension",
+    "E-Commerce",
+    "Compliance",
+    "FinTech",
+    "Open source"
+  ],
+  "tools": [
+    "JavaScript",
+    "Python",
+    "Chrome",
+    "GitHub",
+    "TypeScript"
+  ],
+  "projects": [
+    {
+      "name": "Amazon VAT Auditor",
+      "description": "Zero-upload Chrome extension & FY2026 CLI kit for EU/UK VAT, ECB/HMRC statutory FX, and Account Level Reserve cutoff auditing.",
+      "url": "https://amazon-vat.metamirror.club/"
+    },
+    {
+      "name": "Coupang Reconciler",
+      "description": "Local-first Chrome extension & 2026H2 CLI kit for Coupang settlement, SMBS FX, and reserve cutoff tax reconciliation.",
+      "url": "https://coupang.metamirror.club/coupang-receipt-expense-guide.html"
+    },
+    {
+      "name": "Amazon VAT Auditor FY2026 CLI",
+      "description": "Zero-dependency Python audit CLI & 49-asset Release kit for EU/UK statutory FX (ECB/HMRC) and reserve cutoff verification.",
+      "url": "https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4"
+    },
+    {
+      "name": "Coupang Reconciler 2026H2 CLI",
+      "description": "Zero-dependency Python audit CLI & 49-asset Release kit for Coupang KR SMBS FX and settlement reserve cutoff auditing.",
+      "url": "https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2"
+    }
+  ]
+}
