@@ -1,0 +1,32 @@
+{
+  "slug": "thorsten-boock",
+  "name": "Thorsten Boock",
+  "avatar": "https://codegy.de/apple-touch-icon.png",
+  "bio": "Freelance software developer. I automate recurring office work with n8n, connect ERP, CRM and shop systems, and build custom software and AI applications on AWS.",
+  "location": "Hamburg, Germany",
+  "website": "https://codegy.de",
+  "github": "tboock",
+  "tags": [
+    "Freelance",
+    "Workflow automation",
+    "Custom software",
+    "AWS"
+  ],
+  "tools": [
+    "TypeScript",
+    "Go",
+    "Kotlin",
+    "Java",
+    "PostgreSQL",
+    "n8n",
+    "AWS",
+    "React"
+  ],
+  "projects": [
+    {
+      "name": "codegy.de",
+      "description": "The website of my freelance business: React and TypeScript rendered to static HTML at build time, with no React in the browser.",
+      "url": "https://codegy.de/"
+    }
+  ]
+}
