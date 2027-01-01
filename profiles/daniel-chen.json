@@ -1,0 +1,29 @@
+{
+  "slug": "daniel-chen",
+  "name": "Daniel Chen",
+  "bio": "Independent developer and AI deployment engineer (FDE) in Nanjing, China, building websites, apps and AI automation for small businesses. Writing about practical AI adoption at AI落地前线.",
+  "location": "Nanjing, China",
+  "website": "https://www.gaoqiangq.cn",
+  "github": "xinhuoyuan",
+  "tags": [
+    "Indie",
+    "FDE",
+    "AI automation",
+    "Websites",
+    "Apps"
+  ],
+  "tools": [
+    "Flutter",
+    "TypeScript",
+    "JavaScript",
+    "Vue",
+    "React"
+  ],
+  "projects": [
+    {
+      "name": "Daniel Chen — AI落地前线",
+      "description": "Personal site and blog on practical AI deployment, SEO/GEO and independent development, with an RSS feed.",
+      "url": "https://www.gaoqiangq.cn"
+    }
+  ]
+}
